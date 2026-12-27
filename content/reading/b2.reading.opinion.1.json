@@ -1,0 +1,63 @@
+{
+ "id": "b2.reading.opinion.1",
+ "comp": "b2.reading.opinion",
+ "title": "Pohvala dosadi",
+ "text": "My daughter informed me last week that she was 'literally dying of boredom'. She had been without a screen for eleven minutes. I am pleased to report that she survived, and that by the end of the afternoon the living room had become a hospital for injured vegetables.\n\nI don't want to sound like one of those columnists who believe civilisation ended with the invention of the smartphone. I am writing this on one. But I do wonder what we lose when every empty moment is filled for us. The best ideas I have ever had, admittedly not a long list, came to me in queues, on trains and in dentists' waiting rooms.\n\nApps promise to 'save us time', and then sell that same time back to us in fifteen-second pieces. Perhaps the truly radical act today is not deleting an account but simply staring out of the window, and refusing to feel guilty about it.",
+ "questions": [
+  {
+   "id": "b2.reading.opinion.1.q1",
+   "type": "mc",
+   "q": "What happened after the daughter was bored?",
+   "answer": "She invented a game.",
+   "wrong": [
+    "She became ill.",
+    "She cooked vegetables.",
+    "She got her phone back."
+   ]
+  },
+  {
+   "id": "b2.reading.opinion.1.q2",
+   "type": "mc",
+   "q": "What is the author's attitude to smartphones?",
+   "answer": "critical, but not completely against them",
+   "wrong": [
+    "strongly opposed to them",
+    "enthusiastic about them",
+    "completely indifferent"
+   ]
+  },
+  {
+   "id": "b2.reading.opinion.1.q3",
+   "type": "mc",
+   "q": "'Admittedly not a long list' shows that the author is",
+   "answer": "making a joke about himself or herself",
+   "wrong": [
+    "proud of many achievements",
+    "complaining about readers",
+    "quoting a scientist"
+   ]
+  },
+  {
+   "id": "b2.reading.opinion.1.q4",
+   "type": "mc",
+   "q": "What does the author say about apps?",
+   "answer": "They take the time they claim to save.",
+   "wrong": [
+    "They are too expensive.",
+    "They help us in queues.",
+    "They should be banned for children."
+   ]
+  },
+  {
+   "id": "b2.reading.opinion.1.q5",
+   "type": "mc",
+   "q": "What is the main point of the text?",
+   "answer": "Doing nothing has value.",
+   "wrong": [
+    "Children need more homework.",
+    "Technology ruins families.",
+    "People should delete their accounts."
+   ]
+  }
+ ]
+}

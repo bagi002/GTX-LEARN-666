@@ -1,0 +1,63 @@
+{
+ "id": "a2.reading.emails.1",
+ "comp": "a2.reading.emails",
+ "title": "Rođendan",
+ "text": "Hi Mia,\n\nThanks for the invitation! I'd love to come to your birthday party, but I have a small problem. I'm working on Saturday until eight, so I can't be there at seven. Is it OK if I come later, at about nine?\n\nAlso, is Leo coming? I borrowed a book from him in the summer and I'd like to give it back.\n\nDo you need anything? I can bring some juice or a cake. My brother says he can drive me, so I don't have to take the bus.\n\nSee you soon,\nNina",
+ "questions": [
+  {
+   "id": "a2.reading.emails.1.q1",
+   "type": "mc",
+   "q": "Why can't Nina arrive at seven?",
+   "answer": "She has to work.",
+   "wrong": [
+    "She has no car.",
+    "She is ill.",
+    "She is at another party."
+   ]
+  },
+  {
+   "id": "a2.reading.emails.1.q2",
+   "type": "mc",
+   "q": "What does she want to give Leo?",
+   "answer": "his book",
+   "wrong": [
+    "a present",
+    "a cake",
+    "her phone number"
+   ]
+  },
+  {
+   "id": "a2.reading.emails.1.q3",
+   "type": "mc",
+   "q": "How will she get to the party?",
+   "answer": "by car",
+   "wrong": [
+    "by bus",
+    "on foot",
+    "by taxi"
+   ]
+  },
+  {
+   "id": "a2.reading.emails.1.q4",
+   "type": "mc",
+   "q": "What does Nina offer?",
+   "answer": "to bring food or drink",
+   "wrong": [
+    "to clean the house",
+    "to pay for the party",
+    "to drive Mia"
+   ]
+  },
+  {
+   "id": "a2.reading.emails.1.q5",
+   "type": "mc",
+   "q": "When does Nina hope to arrive?",
+   "answer": "around nine",
+   "wrong": [
+    "at seven",
+    "at eight exactly",
+    "after midnight"
+   ]
+  }
+ ]
+}

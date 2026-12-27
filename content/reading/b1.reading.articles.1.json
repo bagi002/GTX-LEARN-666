@@ -1,0 +1,63 @@
+{
+ "id": "b1.reading.articles.1",
+ "comp": "b1.reading.articles",
+ "title": "Četiri dana posla",
+ "text": "When a small software company in Leeds announced a four-day week, many people expected it to fail. The employees kept the same salary but had to do the same amount of work in four days instead of five.\n\nA year later, the results are surprising. Sales have gone up slightly, sick days have fallen by a third, and nobody has left the company. 'We didn't work faster,' explains the director. 'We simply stopped doing useless things. Meetings that used to take an hour now take fifteen minutes.'\n\nStill, the change wasn't easy for everyone. Employees who deal with customers had to work in two groups, because clients still call on Fridays. Some staff also admitted that the four days feel more intense, and that they miss chatting with colleagues over coffee.\n\nThe company has decided to keep the system, although it warns others not to copy it without careful planning.",
+ "questions": [
+  {
+   "id": "b1.reading.articles.1.q1",
+   "type": "mc",
+   "q": "What stayed the same after the change?",
+   "answer": "the salary",
+   "wrong": [
+    "the number of days",
+    "the length of meetings",
+    "the number of sick days"
+   ]
+  },
+  {
+   "id": "b1.reading.articles.1.q2",
+   "type": "mc",
+   "q": "According to the director, why did it work?",
+   "answer": "They cut unnecessary activities.",
+   "wrong": [
+    "People worked much faster.",
+    "They hired more people.",
+    "They had fewer customers."
+   ]
+  },
+  {
+   "id": "b1.reading.articles.1.q3",
+   "type": "mc",
+   "q": "Why do some employees work in two groups?",
+   "answer": "Customers still need help on Fridays.",
+   "wrong": [
+    "The office is too small.",
+    "They don't get along.",
+    "They want to earn more."
+   ]
+  },
+  {
+   "id": "b1.reading.articles.1.q4",
+   "type": "mc",
+   "q": "What do some employees miss?",
+   "answer": "informal talks with colleagues",
+   "wrong": [
+    "long meetings",
+    "higher salaries",
+    "working at home"
+   ]
+  },
+  {
+   "id": "b1.reading.articles.1.q5",
+   "type": "mc",
+   "q": "What is the company's advice to others?",
+   "answer": "Plan carefully before trying it.",
+   "wrong": [
+    "Copy it immediately.",
+    "Don't try it at all.",
+    "Reduce salaries first."
+   ]
+  }
+ ]
+}

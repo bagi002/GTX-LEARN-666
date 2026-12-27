@@ -1,0 +1,76 @@
+{
+ "id": "b2.listening.lectures.1",
+ "comp": "b2.listening.lectures",
+ "title": "Zašto gradovi ponavljaju istu grešku",
+ "script": [
+  {
+   "who": "A",
+   "say": "Let me begin with a paradox. When a city widens a busy road, traffic improves for a few months, and then it gets worse again, often worse than before. Economists call this induced demand. Put simply, when driving becomes easier, more people choose to drive."
+  },
+  {
+   "who": "A",
+   "say": "Now, this doesn't mean that building roads is always pointless. If a region is growing, extra capacity may bring real benefits, even when congestion stays the same, because more people reach their destination. The mistake is to promise that congestion will disappear."
+  },
+  {
+   "who": "A",
+   "say": "So what does work? Charging drivers at peak times has proved remarkably effective in cities such as Stockholm. Interestingly, most residents opposed the charge before it was introduced, and most supported it a year later. In other words, people are not always good at predicting what they will like."
+  }
+ ],
+ "questions": [
+  {
+   "id": "b2.listening.lectures.1.q1",
+   "type": "mc",
+   "q": "What is 'induced demand'?",
+   "answer": "Easier driving attracts more drivers.",
+   "wrong": [
+    "Drivers demand new roads.",
+    "Traffic falls when roads widen.",
+    "People avoid busy roads."
+   ]
+  },
+  {
+   "id": "b2.listening.lectures.1.q2",
+   "type": "mc",
+   "q": "What does the speaker say about new roads?",
+   "answer": "They can help, but won't end congestion.",
+   "wrong": [
+    "They are always useless.",
+    "They always solve the problem.",
+    "They are only for economists."
+   ]
+  },
+  {
+   "id": "b2.listening.lectures.1.q3",
+   "type": "mc",
+   "q": "What was effective in Stockholm?",
+   "answer": "charging drivers at busy times",
+   "wrong": [
+    "building wider roads",
+    "banning cars",
+    "free public transport"
+   ]
+  },
+  {
+   "id": "b2.listening.lectures.1.q4",
+   "type": "mc",
+   "q": "How did public opinion change?",
+   "answer": "from opposition to support",
+   "wrong": [
+    "from support to opposition",
+    "It didn't change.",
+    "Nobody was asked."
+   ]
+  },
+  {
+   "id": "b2.listening.lectures.1.q5",
+   "type": "mc",
+   "q": "What general conclusion does the speaker draw?",
+   "answer": "People misjudge their future preferences.",
+   "wrong": [
+    "Economists are usually wrong.",
+    "Cities shouldn't change anything.",
+    "Residents always resist and regret."
+   ]
+  }
+ ]
+}

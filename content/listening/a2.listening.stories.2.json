@@ -1,0 +1,68 @@
+{
+ "id": "a2.listening.stories.2",
+ "comp": "a2.listening.stories",
+ "title": "Prvi dan na poslu",
+ "script": [
+  {
+   "who": "A",
+   "say": "I'll never forget my first day at work. I got up early and put on my best clothes. The bus was late, so I took a taxi. When I arrived, the building was empty. I waited for twenty minutes and then I called my boss. She laughed and said, today is Sunday. You start tomorrow! I was embarrassed, but on Monday she had a coffee ready for me."
+  }
+ ],
+ "questions": [
+  {
+   "id": "a2.listening.stories.2.q1",
+   "type": "mc",
+   "q": "How did the person get to work?",
+   "answer": "by taxi",
+   "wrong": [
+    "by bus",
+    "on foot",
+    "by car with the boss"
+   ]
+  },
+  {
+   "id": "a2.listening.stories.2.q2",
+   "type": "mc",
+   "q": "Why was the building empty?",
+   "answer": "It was Sunday.",
+   "wrong": [
+    "It was too early in the morning.",
+    "Everyone was ill.",
+    "It was the wrong address."
+   ]
+  },
+  {
+   "id": "a2.listening.stories.2.q3",
+   "type": "mc",
+   "q": "How did the boss react?",
+   "answer": "She found it funny.",
+   "wrong": [
+    "She was angry.",
+    "She was worried.",
+    "She didn't answer."
+   ]
+  },
+  {
+   "id": "a2.listening.stories.2.q4",
+   "type": "mc",
+   "q": "How long did the person wait before calling?",
+   "answer": "twenty minutes",
+   "wrong": [
+    "two minutes",
+    "an hour",
+    "twelve minutes"
+   ]
+  },
+  {
+   "id": "a2.listening.stories.2.q5",
+   "type": "mc",
+   "q": "What happened on Monday?",
+   "answer": "The boss made or bought coffee.",
+   "wrong": [
+    "The person was late again.",
+    "The boss was ill.",
+    "The person lost the job."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "id": "a2.reading.articles.2",
+ "comp": "a2.reading.articles",
+ "title": "Grad bicikala",
+ "text": "Thirty years ago, Bikeville was full of cars. The air was bad and children couldn't play outside. Then the city built 200 kilometres of bike paths and made parking in the centre very expensive.\n\nToday more than half of the people cycle to work or school. Shops were afraid of losing customers, but the opposite happened: people on bikes stop more often and spend more.\n\nNot everybody is happy. Some older people say that cyclists go too fast, and in winter the paths are sometimes dangerous because of the ice.",
+ "questions": [
+  {
+   "id": "a2.reading.articles.2.q1",
+   "type": "mc",
+   "q": "What was the problem thirty years ago?",
+   "answer": "There were too many cars.",
+   "wrong": [
+    "There were no shops.",
+    "There were too many bikes.",
+    "People had no work."
+   ]
+  },
+  {
+   "id": "a2.reading.articles.2.q2",
+   "type": "mc",
+   "q": "What did the city do?",
+   "answer": "built paths and made parking expensive",
+   "wrong": [
+    "closed the shops",
+    "gave everyone a bike",
+    "built more car parks"
+   ]
+  },
+  {
+   "id": "a2.reading.articles.2.q3",
+   "type": "mc",
+   "q": "What happened to the shops?",
+   "answer": "They earned more.",
+   "wrong": [
+    "They closed.",
+    "They moved out of the city.",
+    "They lost customers."
+   ]
+  },
+  {
+   "id": "a2.reading.articles.2.q4",
+   "type": "mc",
+   "q": "What do some older people complain about?",
+   "answer": "fast cyclists",
+   "wrong": [
+    "expensive bikes",
+    "bad air",
+    "noise from cars"
+   ]
+  },
+  {
+   "id": "a2.reading.articles.2.q5",
+   "type": "mc",
+   "q": "When can the paths be dangerous?",
+   "answer": "in winter",
+   "wrong": [
+    "at night",
+    "in summer",
+    "at weekends"
+   ]
+  }
+ ]
+}

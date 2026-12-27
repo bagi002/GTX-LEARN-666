@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-28",
+  "by": "auto",
+  "focus": "Gdje sam sada?",
+  "tasks": [
+    {
+      "id": "2026-12-28-1",
+      "ref": "placement",
+      "title": "Početni test",
+      "minutes": 20,
+      "where": "site",
+      "why": "Krećemo od nule, a ovdje pokazuješ šta već znaš. Test staje čim postane pretežak."
+    },
+    {
+      "id": "2026-12-28-2",
+      "ref": "agent:a1.speaking.introduce",
+      "title": "Govor sa agentom: Predstavljanje",
+      "minutes": 10,
+      "where": "agent",
+      "why": "Prvi snimak stanja za govor."
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+ "id": "a2.reading.instructions.2",
+ "comp": "a2.reading.instructions",
+ "title": "Kućni red",
+ "text": "Welcome to Green Hostel!\n\nCheck-in is from 2 p.m. If you arrive after 10 p.m., please call us first, because reception will be closed. Guests must leave their rooms by 11 a.m. on the last day.\n\nYou may use the kitchen until midnight, but you have to wash your own dishes. You don't have to bring towels: they are free. Please be quiet after 11 p.m. Smoking is only allowed in the garden.",
+ "questions": [
+  {
+   "id": "a2.reading.instructions.2.q1",
+   "type": "mc",
+   "q": "What should you do if you arrive at 11 p.m.?",
+   "answer": "call before you come",
+   "wrong": [
+    "go to another hostel",
+    "wait until morning",
+    "pay more"
+   ]
+  },
+  {
+   "id": "a2.reading.instructions.2.q2",
+   "type": "mc",
+   "q": "What do guests have to do in the kitchen?",
+   "answer": "wash their dishes",
+   "wrong": [
+    "pay for food",
+    "leave at 11 p.m.",
+    "bring their own plates"
+   ]
+  },
+  {
+   "id": "a2.reading.instructions.2.q3",
+   "type": "mc",
+   "q": "Do guests need to bring towels?",
+   "answer": "No, they are free.",
+   "wrong": [
+    "Yes, always.",
+    "Yes, but only in summer.",
+    "No, there are no showers."
+   ]
+  },
+  {
+   "id": "a2.reading.instructions.2.q4",
+   "type": "mc",
+   "q": "Where can you smoke?",
+   "answer": "in the garden",
+   "wrong": [
+    "in the kitchen",
+    "in your room",
+    "nowhere"
+   ]
+  },
+  {
+   "id": "a2.reading.instructions.2.q5",
+   "type": "mc",
+   "q": "By what time must you leave on the last day?",
+   "answer": "11 a.m.",
+   "wrong": [
+    "2 p.m.",
+    "10 p.m.",
+    "midnight"
+   ]
+  }
+ ]
+}

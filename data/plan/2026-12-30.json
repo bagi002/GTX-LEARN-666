@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-30",
+  "by": "auto",
+  "focus": "Lekcija: Zamjenice i pripadanje",
+  "tasks": [
+    {
+      "id": "2026-12-30-1",
+      "ref": "words",
+      "title": "Riječi",
+      "minutes": 8,
+      "where": "site",
+      "why": "Ponavljanje kojem je došao rok i nekoliko novih."
+    },
+    {
+      "id": "2026-12-30-2",
+      "ref": "lesson:a1.grammar.pronouns",
+      "title": "Lekcija: Zamjenice i pripadanje",
+      "minutes": 12,
+      "where": "site",
+      "why": "Sljedeća nedokazana stavka."
+    },
+    {
+      "id": "2026-12-30-3",
+      "ref": "text:a1.reading.signs.1",
+      "title": "Čitanje: Prodavnica",
+      "minutes": 8,
+      "where": "site",
+      "why": "Cilj: razumijem kratke natpise, radno vrijeme i cijene."
+    }
+  ]
+}

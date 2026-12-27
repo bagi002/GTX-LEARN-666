@@ -1,0 +1,63 @@
+{
+ "id": "b2.reading.analysis.1",
+ "comp": "b2.reading.analysis",
+ "title": "Cijena izbora",
+ "text": "It is widely assumed that more choice makes consumers happier. Yet a growing body of research suggests that, beyond a certain point, additional options do more harm than good. In one frequently cited study, shoppers offered six varieties of jam were far more likely to buy one than those offered twenty-four, even though the larger display attracted more attention.\n\nCritics have pointed out that later attempts to reproduce this result were mixed. When people know exactly what they want, a wide selection appears to be an advantage. The problem arises mainly when preferences are vague and the options are hard to compare, as with insurance policies or pension plans.\n\nThis distinction matters. If the difficulty lies in comparison rather than in quantity, then the solution is not necessarily to remove options but to organise them better. A sensible default, for instance, helps those who would rather not decide, without restricting those who would.",
+ "questions": [
+  {
+   "id": "b2.reading.analysis.1.q1",
+   "type": "mc",
+   "q": "What did the jam study appear to show?",
+   "answer": "A smaller choice led to more purchases.",
+   "wrong": [
+    "A larger display was ignored.",
+    "People prefer expensive jam.",
+    "Choice has no effect on buying."
+   ]
+  },
+  {
+   "id": "b2.reading.analysis.1.q2",
+   "type": "mc",
+   "q": "What do the critics say?",
+   "answer": "Later studies did not always confirm it.",
+   "wrong": [
+    "The study was invented.",
+    "The study used too few products.",
+    "Shoppers lied about their preferences."
+   ]
+  },
+  {
+   "id": "b2.reading.analysis.1.q3",
+   "type": "mc",
+   "q": "When is a wide selection helpful?",
+   "answer": "when people have clear preferences",
+   "wrong": [
+    "when products are hard to compare",
+    "when buying insurance",
+    "when people are in a hurry"
+   ]
+  },
+  {
+   "id": "b2.reading.analysis.1.q4",
+   "type": "mc",
+   "q": "What does the author recommend?",
+   "answer": "arranging options more clearly",
+   "wrong": [
+    "offering no more than six options",
+    "banning complicated products",
+    "letting experts decide for everyone"
+   ]
+  },
+  {
+   "id": "b2.reading.analysis.1.q5",
+   "type": "mc",
+   "q": "What is the advantage of a 'sensible default'?",
+   "answer": "It helps the undecided without limiting others.",
+   "wrong": [
+    "It increases profits.",
+    "It removes the need for comparison studies.",
+    "It forces people to choose carefully."
+   ]
+  }
+ ]
+}

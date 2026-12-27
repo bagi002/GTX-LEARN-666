@@ -1,0 +1,92 @@
+{
+ "id": "a2.listening.conversations.2",
+ "comp": "a2.listening.conversations",
+ "title": "Problem u hotelu",
+ "script": [
+  {
+   "who": "A",
+   "say": "Reception, how can I help you?"
+  },
+  {
+   "who": "B",
+   "say": "Hello, this is room 214. The heating doesn't work and it's really cold in here."
+  },
+  {
+   "who": "A",
+   "say": "I'm very sorry. I can send someone in an hour."
+  },
+  {
+   "who": "B",
+   "say": "An hour? I have to sleep, I have a flight at five in the morning."
+  },
+  {
+   "who": "A",
+   "say": "I understand. We have a free room on the fourth floor. You can move there now."
+  },
+  {
+   "who": "B",
+   "say": "That would be great. And could you wake me up at three?"
+  },
+  {
+   "who": "A",
+   "say": "Of course."
+  }
+ ],
+ "questions": [
+  {
+   "id": "a2.listening.conversations.2.q1",
+   "type": "mc",
+   "q": "What is the problem?",
+   "answer": "The heating is broken.",
+   "wrong": [
+    "The room is noisy.",
+    "The shower is broken.",
+    "The room is dirty."
+   ]
+  },
+  {
+   "id": "a2.listening.conversations.2.q2",
+   "type": "mc",
+   "q": "What solution does the guest accept?",
+   "answer": "another room",
+   "wrong": [
+    "a free breakfast",
+    "a repair in an hour",
+    "his or her money back"
+   ]
+  },
+  {
+   "id": "a2.listening.conversations.2.q3",
+   "type": "mc",
+   "q": "Why is the guest in a hurry?",
+   "answer": "an early flight",
+   "wrong": [
+    "a late dinner",
+    "a meeting",
+    "a sick child"
+   ]
+  },
+  {
+   "id": "a2.listening.conversations.2.q4",
+   "type": "mc",
+   "q": "When does the guest want to wake up?",
+   "answer": "at three",
+   "wrong": [
+    "at five",
+    "at four",
+    "at two"
+   ]
+  },
+  {
+   "id": "a2.listening.conversations.2.q5",
+   "type": "mc",
+   "q": "Where is the new room?",
+   "answer": "on the fourth floor",
+   "wrong": [
+    "on the second floor",
+    "next to reception",
+    "in another hotel"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "checkins": [
+  {"level": "A1", "en": "How are you today? Why?", "bs": "Kako si danas? Zašto?", "starter": "I'm ... today because ..."},
+  {"level": "A1", "en": "What did you eat today?", "bs": "Šta si danas jeo?", "starter": "Today I ate ..."},
+  {"level": "A1", "en": "Where are you right now? What can you see?", "bs": "Gdje si sada? Šta vidiš?", "starter": "I'm in ... I can see ..."},
+  {"level": "A1", "en": "What is the best thing about today?", "bs": "Šta je najbolje u današnjem danu?", "starter": "The best thing is ..."},
+  {"level": "A1", "en": "Who did you talk to today?", "bs": "S kim si danas razgovarao?", "starter": "I talked to ..."},
+  {"level": "A1", "en": "What is the weather like where you are?", "bs": "Kakvo je vrijeme kod tebe?", "starter": "It's ..."},
+  {"level": "A1", "en": "What music do you like?", "bs": "Kakvu muziku voliš?", "starter": "I like ... because ..."},
+  {"level": "A1", "en": "What do you do on Sundays?", "bs": "Šta radiš nedjeljom?", "starter": "On Sundays I ..."},
+  {"level": "A1", "en": "Do you drink coffee or tea? When?", "bs": "Piješ li kafu ili čaj? Kada?", "starter": "I drink ... in the ..."},
+  {"level": "A1", "en": "Tell me about your room. What is in it?", "bs": "Opiši mi svoju sobu. Šta je u njoj?", "starter": "There is ... There are ..."},
+  {"level": "A1", "en": "What time did you get up today?", "bs": "Kada si danas ustao?", "starter": "I got up at ..."},
+  {"level": "A1", "en": "What makes you happy?", "bs": "Šta te usrećuje?", "starter": "... makes me happy."},
+  {"level": "A2", "en": "What was the hardest part of your day?", "bs": "Šta ti je danas bilo najteže?", "starter": "The hardest part was ..."},
+  {"level": "A2", "en": "What did you do last weekend?", "bs": "Šta si radio prošlog vikenda?", "starter": "Last weekend I ..."},
+  {"level": "A2", "en": "What are you going to do tomorrow?", "bs": "Šta ćeš raditi sutra?", "starter": "Tomorrow I'm going to ..."},
+  {"level": "A2", "en": "What is one thing you want to change in your life?", "bs": "Šta bi želio promijeniti u svom životu?", "starter": "I want to ... because ..."},
+  {"level": "A2", "en": "Which place would you like to visit and why?", "bs": "Koje mjesto bi volio posjetiti i zašto?", "starter": "I'd like to visit ... because ..."},
+  {"level": "A2", "en": "What were you like as a child?", "bs": "Kakav si bio kao dijete?", "starter": "As a child I was ..."},
+  {"level": "A2", "en": "What did you learn this week, in English or in life?", "bs": "Šta si naučio ove sedmice, u engleskom ili u životu?", "starter": "This week I learned ..."},
+  {"level": "A2", "en": "Who helps you when you have a problem?", "bs": "Ko ti pomaže kada imaš problem?", "starter": "When I have a problem, ..."},
+  {"level": "B1", "en": "What have you been thinking about lately?", "bs": "O čemu razmišljaš u posljednje vrijeme?", "starter": "Lately I've been thinking about ..."},
+  {"level": "B1", "en": "If you had one free month, what would you do?", "bs": "Šta bi radio da imaš mjesec dana slobodno?", "starter": "If I had a free month, I would ..."},
+  {"level": "B1", "en": "What is a decision you are glad you made?", "bs": "Zbog koje odluke ti je danas drago?", "starter": "I'm glad I decided to ..."},
+  {"level": "B1", "en": "What used to be difficult for you, but isn't anymore?", "bs": "Šta ti je nekada bilo teško, a sada više nije?", "starter": "I used to find it hard to ..."},
+  {"level": "B1", "en": "What would you like to be able to say in English that you can't yet?", "bs": "Šta bi volio znati reći na engleskom, a još ne znaš?", "starter": "I'd like to be able to ..."},
+  {"level": "B2", "en": "What is something you have changed your mind about?", "bs": "O čemu si promijenio mišljenje?", "starter": "I used to believe that ..., but ..."},
+  {"level": "B2", "en": "What advice would you have given yourself five years ago?", "bs": "Šta bi sebi savjetovao prije pet godina?", "starter": "I would have told myself ..."},
+  {"level": "B2", "en": "What do people often misunderstand about your work?", "bs": "Šta ljudi često pogrešno shvate o tvom poslu?", "starter": "People tend to assume that ..."}
+ ]
+}

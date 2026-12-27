@@ -1,0 +1,38 @@
+name: Telegram bot
+
+on:
+  schedule:
+    - cron: "11,41 5-21 * * *" # UTC; tačan lokalni raspored je u data/profile.json
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: telegram
+  cancel-in-progress: false
+
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - if: env.TELEGRAM_BOT_TOKEN != ''
+        uses: actions/checkout@v7
+        with:
+          ref: main
+          fetch-depth: 0
+      - if: env.TELEGRAM_BOT_TOKEN != ''
+        env:
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          GTX_REPO_PRIVATE=$(gh api "repos/$GITHUB_REPOSITORY" --jq .private)
+          export GTX_REPO_PRIVATE
+          python3 tools/gtx.py bot
+      # i kad nešto pukne upiši šta je poslato, da se poruke ne ponavljaju
+      - if: always() && env.TELEGRAM_BOT_TOKEN != ''
+        run: bash .github/scripts/save.sh "Telegram"

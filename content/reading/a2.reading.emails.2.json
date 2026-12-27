@@ -1,0 +1,63 @@
+{
+ "id": "a2.reading.emails.2",
+ "comp": "a2.reading.emails",
+ "title": "Nova kancelarija",
+ "text": "Dear all,\n\nNext Monday we are moving to the new office in King Street. Please put your things in the boxes before Friday at 3 p.m. and write your name on each box. Don't pack your computers: the IT team will move them on Saturday.\n\nOn Monday the office opens at 10, not at 8. You need a new card to enter the building. You can get it from Rosa at reception.\n\nThere is no car park, but the metro station is two minutes away.\n\nBest wishes,\nDaniel",
+ "questions": [
+  {
+   "id": "a2.reading.emails.2.q1",
+   "type": "mc",
+   "q": "What must employees do before Friday afternoon?",
+   "answer": "pack their things",
+   "wrong": [
+    "move their computers",
+    "get a new card",
+    "clean the office"
+   ]
+  },
+  {
+   "id": "a2.reading.emails.2.q2",
+   "type": "mc",
+   "q": "Who will move the computers?",
+   "answer": "the IT team",
+   "wrong": [
+    "the employees",
+    "Rosa",
+    "Daniel"
+   ]
+  },
+  {
+   "id": "a2.reading.emails.2.q3",
+   "type": "mc",
+   "q": "What is different on Monday?",
+   "answer": "The office opens later.",
+   "wrong": [
+    "The office is closed.",
+    "Everyone works at home.",
+    "The metro is closed."
+   ]
+  },
+  {
+   "id": "a2.reading.emails.2.q4",
+   "type": "mc",
+   "q": "Where can people get a new card?",
+   "answer": "at reception",
+   "wrong": [
+    "at the metro station",
+    "from Daniel",
+    "in the boxes"
+   ]
+  },
+  {
+   "id": "a2.reading.emails.2.q5",
+   "type": "mc",
+   "q": "What is one problem with the new office?",
+   "answer": "You can't park there.",
+   "wrong": [
+    "It's far from the metro.",
+    "It has no reception.",
+    "It's too small."
+   ]
+  }
+ ]
+}

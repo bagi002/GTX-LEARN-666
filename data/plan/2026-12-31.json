@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "by": "auto",
+  "focus": "Provjera: Glagol TO BE",
+  "tasks": [
+    {
+      "id": "2026-12-31-1",
+      "ref": "words",
+      "title": "Riječi",
+      "minutes": 8,
+      "where": "site",
+      "why": "Ponavljanje kojem je došao rok i nekoliko novih."
+    },
+    {
+      "id": "2026-12-31-2",
+      "ref": "practice:a1.grammar.be",
+      "title": "Provjera: Glagol TO BE",
+      "minutes": 8,
+      "where": "site",
+      "why": "Objašnjenje je iza tebe, sada treba dokaz."
+    },
+    {
+      "id": "2026-12-31-3",
+      "ref": "agent:a1.writing.form",
+      "title": "Pisanje sa agentom: Obrazac i podaci",
+      "minutes": 12,
+      "where": "agent",
+      "why": "Cilj: popunim obrazac i napišem osnovne podatke."
+    }
+  ]
+}

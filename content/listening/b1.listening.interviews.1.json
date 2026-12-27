@@ -1,0 +1,96 @@
+{
+ "id": "b1.listening.interviews.1",
+ "comp": "b1.listening.interviews",
+ "title": "Život na farmi",
+ "script": [
+  {
+   "who": "A",
+   "say": "Today I'm talking to Helen, who left her job in a bank to run a farm. Helen, was it an easy decision?"
+  },
+  {
+   "who": "B",
+   "say": "Not at all. I'd been thinking about it for years, but I was afraid of losing a regular salary."
+  },
+  {
+   "who": "A",
+   "say": "So what changed?"
+  },
+  {
+   "who": "B",
+   "say": "My father got ill, and somebody had to look after the animals. I took two months off, and I never went back."
+  },
+  {
+   "who": "A",
+   "say": "Do you regret it?"
+  },
+  {
+   "who": "B",
+   "say": "Never. Well, maybe in February, when it's dark and the water is frozen. But I don't miss sitting in front of a screen."
+  },
+  {
+   "who": "A",
+   "say": "And financially?"
+  },
+  {
+   "who": "B",
+   "say": "I earn about half of what I used to. On the other hand, I hardly spend anything."
+  }
+ ],
+ "questions": [
+  {
+   "id": "b1.listening.interviews.1.q1",
+   "type": "mc",
+   "q": "What had stopped Helen from changing her life earlier?",
+   "answer": "fear of losing a stable income",
+   "wrong": [
+    "her father",
+    "a lack of experience",
+    "her love for the bank"
+   ]
+  },
+  {
+   "id": "b1.listening.interviews.1.q2",
+   "type": "mc",
+   "q": "What finally made her move?",
+   "answer": "a family situation",
+   "wrong": [
+    "losing her job",
+    "an advertisement",
+    "boredom"
+   ]
+  },
+  {
+   "id": "b1.listening.interviews.1.q3",
+   "type": "mc",
+   "q": "What does she find hard?",
+   "answer": "winter conditions",
+   "wrong": [
+    "working alone",
+    "the animals",
+    "missing her colleagues"
+   ]
+  },
+  {
+   "id": "b1.listening.interviews.1.q4",
+   "type": "mc",
+   "q": "What does she say about money?",
+   "answer": "She earns less but also spends less.",
+   "wrong": [
+    "She earns the same.",
+    "She regrets the lower income.",
+    "She earns twice as much."
+   ]
+  },
+  {
+   "id": "b1.listening.interviews.1.q5",
+   "type": "mc",
+   "q": "What did Helen originally plan?",
+   "answer": "to stay for two months",
+   "wrong": [
+    "to sell the farm",
+    "to stay for ever",
+    "to work at both places"
+   ]
+  }
+ ]
+}

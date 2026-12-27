@@ -1,0 +1,52 @@
+{
+ "id": "a1.reading.people.1",
+ "comp": "a1.reading.people",
+ "title": "Lucy",
+ "text": "My name is Lucy Brown. I am twenty-eight years old and I am from Scotland. I live in Madrid with my husband, Pablo. I am a nurse in a children's hospital. I speak English and Spanish. In my free time I like swimming, but I don't like football. Pablo loves it!",
+ "questions": [
+  {
+   "id": "a1.reading.people.1.q1",
+   "type": "mc",
+   "q": "Gdje Lucy sada živi?",
+   "answer": "u Madridu",
+   "wrong": [
+    "u Škotskoj",
+    "u Londonu",
+    "u bolnici"
+   ]
+  },
+  {
+   "id": "a1.reading.people.1.q2",
+   "type": "mc",
+   "q": "Šta je Lucy po zanimanju?",
+   "answer": "medicinska sestra",
+   "wrong": [
+    "nastavnica",
+    "doktorica",
+    "plivačica"
+   ]
+  },
+  {
+   "id": "a1.reading.people.1.q3",
+   "type": "mc",
+   "q": "Ko voli fudbal?",
+   "answer": "Pablo",
+   "wrong": [
+    "Lucy",
+    "oboje",
+    "niko"
+   ]
+  },
+  {
+   "id": "a1.reading.people.1.q4",
+   "type": "mc",
+   "q": "Koliko jezika Lucy govori?",
+   "answer": "dva",
+   "wrong": [
+    "jedan",
+    "tri",
+    "četiri"
+   ]
+  }
+ ]
+}

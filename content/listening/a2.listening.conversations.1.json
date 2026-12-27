@@ -1,0 +1,92 @@
+{
+ "id": "a2.listening.conversations.1",
+ "comp": "a2.listening.conversations",
+ "title": "Planovi za vikend",
+ "script": [
+  {
+   "who": "A",
+   "say": "Do you want to go hiking on Saturday?"
+  },
+  {
+   "who": "B",
+   "say": "I'd love to, but I have to help my brother. He's moving to a new flat."
+  },
+  {
+   "who": "A",
+   "say": "What about Sunday?"
+  },
+  {
+   "who": "B",
+   "say": "Sunday is good. But the weather forecast says it's going to rain in the afternoon."
+  },
+  {
+   "who": "A",
+   "say": "Then let's start early. I can pick you up at seven."
+  },
+  {
+   "who": "B",
+   "say": "Seven! OK, but you bring the coffee."
+  },
+  {
+   "who": "A",
+   "say": "Deal."
+  }
+ ],
+ "questions": [
+  {
+   "id": "a2.listening.conversations.1.q1",
+   "type": "mc",
+   "q": "Why can't B go on Saturday?",
+   "answer": "He or she is helping a relative.",
+   "wrong": [
+    "It's going to rain.",
+    "He or she is working.",
+    "He or she is ill."
+   ]
+  },
+  {
+   "id": "a2.listening.conversations.1.q2",
+   "type": "mc",
+   "q": "Why do they decide to start early?",
+   "answer": "because of the rain",
+   "wrong": [
+    "because of the traffic",
+    "because of work",
+    "because of the brother"
+   ]
+  },
+  {
+   "id": "a2.listening.conversations.1.q3",
+   "type": "mc",
+   "q": "When will they go hiking?",
+   "answer": "on Sunday morning",
+   "wrong": [
+    "on Saturday morning",
+    "on Sunday afternoon",
+    "next week"
+   ]
+  },
+  {
+   "id": "a2.listening.conversations.1.q4",
+   "type": "mc",
+   "q": "What must A bring?",
+   "answer": "coffee",
+   "wrong": [
+    "food",
+    "an umbrella",
+    "a map"
+   ]
+  },
+  {
+   "id": "a2.listening.conversations.1.q5",
+   "type": "mc",
+   "q": "How will they travel to the start?",
+   "answer": "A will pick B up.",
+   "wrong": [
+    "by bus",
+    "separately",
+    "B will drive."
+   ]
+  }
+ ]
+}

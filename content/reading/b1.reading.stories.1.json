@@ -1,0 +1,63 @@
+{
+ "id": "b1.reading.stories.1",
+ "comp": "b1.reading.stories",
+ "title": "Kofer",
+ "text": "When Marta opened the suitcase in her hotel room, she knew at once that something was wrong. Instead of her clothes, there were children's drawings, dozens of them, and a pair of old boots.\n\nShe called the airport, but the line was busy. So she looked at the drawings more carefully. On the back of one, someone had written a phone number. She hesitated, then dialled it.\n\nAn old man answered. He had just discovered Marta's laptop and was, he said, 'terrified of touching it'. The drawings were from his pupils. He had taught in a mountain village for forty years, and that week he had retired. The boots were the ones he had worn on his first day.\n\nThey met at the airport café. Marta had planned to stay five minutes. She stayed for three hours and missed her meeting, which, as she later told her boss, was the best decision of the trip.",
+ "questions": [
+  {
+   "id": "b1.reading.stories.1.q1",
+   "type": "mc",
+   "q": "How did Marta realise she had the wrong suitcase?",
+   "answer": "She saw things that weren't hers.",
+   "wrong": [
+    "The colour was different.",
+    "The airport called her.",
+    "It was too heavy."
+   ]
+  },
+  {
+   "id": "b1.reading.stories.1.q2",
+   "type": "mc",
+   "q": "How did she find the owner?",
+   "answer": "She found a phone number on a drawing.",
+   "wrong": [
+    "The airport gave her his name.",
+    "His name was on the boots.",
+    "He came to her hotel."
+   ]
+  },
+  {
+   "id": "b1.reading.stories.1.q3",
+   "type": "mc",
+   "q": "Why were the drawings important to the man?",
+   "answer": "His pupils had made them.",
+   "wrong": [
+    "He was a famous artist.",
+    "He wanted to sell them.",
+    "His children had made them."
+   ]
+  },
+  {
+   "id": "b1.reading.stories.1.q4",
+   "type": "mc",
+   "q": "What had the man just done?",
+   "answer": "retired",
+   "wrong": [
+    "started teaching",
+    "bought a laptop",
+    "moved to a village"
+   ]
+  },
+  {
+   "id": "b1.reading.stories.1.q5",
+   "type": "mc",
+   "q": "How did Marta feel about missing the meeting?",
+   "answer": "She didn't regret it.",
+   "wrong": [
+    "She was ashamed.",
+    "She was angry with the man.",
+    "She was afraid of losing her job."
+   ]
+  }
+ ]
+}

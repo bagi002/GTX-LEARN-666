@@ -1,0 +1,52 @@
+{
+ "id": "a1.reading.signs.2",
+ "comp": "a1.reading.signs",
+ "title": "Muzej",
+ "text": "CITY MUSEUM\nTickets: adults £8, children under 12 free\nPlease leave big bags at the desk.\nNo photos in Room 3.\nThe café is on the first floor.",
+ "questions": [
+  {
+   "id": "a1.reading.signs.2.q1",
+   "type": "mc",
+   "q": "Koliko plaća dijete od deset godina?",
+   "answer": "ništa",
+   "wrong": [
+    "8 funti",
+    "4 funte",
+    "12 funti"
+   ]
+  },
+  {
+   "id": "a1.reading.signs.2.q2",
+   "type": "mc",
+   "q": "Gdje ostavljaš veliku torbu?",
+   "answer": "na pultu",
+   "wrong": [
+    "u sobi 3",
+    "u kafiću",
+    "ispred muzeja"
+   ]
+  },
+  {
+   "id": "a1.reading.signs.2.q3",
+   "type": "mc",
+   "q": "Gdje se ne smije slikati?",
+   "answer": "u sobi 3",
+   "wrong": [
+    "u cijelom muzeju",
+    "u kafiću",
+    "na pultu"
+   ]
+  },
+  {
+   "id": "a1.reading.signs.2.q4",
+   "type": "mc",
+   "q": "Na kojem spratu je kafić?",
+   "answer": "na prvom",
+   "wrong": [
+    "na drugom",
+    "na trećem",
+    "u prizemlju"
+   ]
+  }
+ ]
+}

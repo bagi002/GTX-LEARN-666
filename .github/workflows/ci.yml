@@ -1,0 +1,18 @@
+name: Testovi
+
+on:
+  push:
+    paths-ignore: ["data/**", "STATUS.md"]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 tools/gtx.py check
+      - run: python3 -m unittest discover -s tests
+      - run: node --test tests/*.test.mjs

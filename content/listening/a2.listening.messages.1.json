@@ -1,0 +1,68 @@
+{
+ "id": "a2.listening.messages.1",
+ "comp": "a2.listening.messages",
+ "title": "Glasovna poruka",
+ "script": [
+  {
+   "who": "A",
+   "say": "Hi, this is Doctor Green's office with a message for Mr Khan. Your appointment on Tuesday at ten has been cancelled, because the doctor is ill. We can offer you Thursday at half past two or Friday at nine. Please call us before five o'clock today on 555 0172. And please bring your blood test results. Thank you."
+  }
+ ],
+ "questions": [
+  {
+   "id": "a2.listening.messages.1.q1",
+   "type": "mc",
+   "q": "Why was the appointment cancelled?",
+   "answer": "The doctor is ill.",
+   "wrong": [
+    "Mr Khan is ill.",
+    "The office is closed.",
+    "The results are late."
+   ]
+  },
+  {
+   "id": "a2.listening.messages.1.q2",
+   "type": "mc",
+   "q": "What are the new options?",
+   "answer": "Thursday 2:30 or Friday 9:00",
+   "wrong": [
+    "Tuesday 10:00 or Friday 9:00",
+    "Thursday 9:00 or Friday 2:30",
+    "Thursday 1:30 or Friday 9:00"
+   ]
+  },
+  {
+   "id": "a2.listening.messages.1.q3",
+   "type": "mc",
+   "q": "What must Mr Khan do today?",
+   "answer": "call the office",
+   "wrong": [
+    "visit the office",
+    "do a blood test",
+    "send an email"
+   ]
+  },
+  {
+   "id": "a2.listening.messages.1.q4",
+   "type": "mc",
+   "q": "What should he bring?",
+   "answer": "test results",
+   "wrong": [
+    "a prescription",
+    "his passport",
+    "money"
+   ]
+  },
+  {
+   "id": "a2.listening.messages.1.q5",
+   "type": "mc",
+   "q": "When does he have to call?",
+   "answer": "before five",
+   "wrong": [
+    "at half past two",
+    "after five",
+    "at nine"
+   ]
+  }
+ ]
+}

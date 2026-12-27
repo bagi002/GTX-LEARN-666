@@ -1,0 +1,31 @@
+name: Spajanje rada agenata
+
+on:
+  push:
+    branches: ["claude/**"]
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: sync-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+          fetch-depth: 0
+      - env:
+          BRANCH: ${{ github.ref_name }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ ! -f .github/scripts/sync.sh ]; then
+            echo "::notice::Sistem još nije u main-u, pa nema automatskog spajanja."
+            exit 0
+          fi
+          bash .github/scripts/sync.sh "$BRANCH"

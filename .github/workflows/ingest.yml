@@ -1,0 +1,34 @@
+name: Upis rezultata
+
+on:
+  issues:
+    types: [opened, edited, reopened]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+  actions: write
+
+concurrency:
+  group: ingest
+  cancel-in-progress: false
+
+jobs:
+  ingest:
+    # Repo je javan, pa se računaju samo Issue-i vlasnika. Isto provjerava i intake.py.
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.issue.user.login == github.repository_owner && startsWith(github.event.issue.title, '[gtx]'))
+    runs-on: ubuntu-latest
+    env:
+      GITHUB_TOKEN: ${{ github.token }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+          fetch-depth: 0
+      - run: python3 tools/gtx.py ingest
+      - run: bash .github/scripts/save.sh "Upiši rezultate"
+      - run: python3 tools/gtx.py ingest --finish

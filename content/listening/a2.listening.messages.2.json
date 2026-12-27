@@ -1,0 +1,68 @@
+{
+ "id": "a2.listening.messages.2",
+ "comp": "a2.listening.messages",
+ "title": "Najava na aerodromu",
+ "script": [
+  {
+   "who": "A",
+   "say": "Attention please. This is an announcement for passengers on flight BA 306 to Rome. Because of strong wind, the flight will leave at 16:20 instead of 15:00. The gate has also changed. Please go to gate 22, not gate 12. Passengers can get a free drink at the café next to gate 20 if they show their ticket. We are sorry for the delay."
+  }
+ ],
+ "questions": [
+  {
+   "id": "a2.listening.messages.2.q1",
+   "type": "mc",
+   "q": "Why is the flight late?",
+   "answer": "bad weather",
+   "wrong": [
+    "a technical problem",
+    "a missing passenger",
+    "a strike"
+   ]
+  },
+  {
+   "id": "a2.listening.messages.2.q2",
+   "type": "mc",
+   "q": "What is the new gate?",
+   "answer": "22",
+   "wrong": [
+    "12",
+    "20",
+    "32"
+   ]
+  },
+  {
+   "id": "a2.listening.messages.2.q3",
+   "type": "mc",
+   "q": "What can passengers get for free?",
+   "answer": "a drink",
+   "wrong": [
+    "a meal",
+    "a new ticket",
+    "a taxi"
+   ]
+  },
+  {
+   "id": "a2.listening.messages.2.q4",
+   "type": "mc",
+   "q": "When will the flight leave?",
+   "answer": "at 16:20",
+   "wrong": [
+    "at 15:00",
+    "at 16:12",
+    "at 15:20"
+   ]
+  },
+  {
+   "id": "a2.listening.messages.2.q5",
+   "type": "mc",
+   "q": "What must passengers show at the café?",
+   "answer": "their ticket",
+   "wrong": [
+    "their passport",
+    "money",
+    "their luggage"
+   ]
+  }
+ ]
+}

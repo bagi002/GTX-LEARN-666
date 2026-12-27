@@ -1,0 +1,77 @@
+{
+ "id": "a1.listening.personal.1",
+ "comp": "a1.listening.personal",
+ "title": "Nova koleginica",
+ "script": [
+  {
+   "who": "A",
+   "say": "Hello! I'm Ben. Are you new here?"
+  },
+  {
+   "who": "B",
+   "say": "Yes, I am. My name is Maria. I'm from Portugal."
+  },
+  {
+   "who": "A",
+   "say": "Nice to meet you, Maria. What do you do?"
+  },
+  {
+   "who": "B",
+   "say": "I'm a designer. This is my first day."
+  },
+  {
+   "who": "A",
+   "say": "Welcome! Is your family here too?"
+  },
+  {
+   "who": "B",
+   "say": "My husband is here, but my parents are in Lisbon."
+  }
+ ],
+ "questions": [
+  {
+   "id": "a1.listening.personal.1.q1",
+   "type": "mc",
+   "q": "Odakle je Maria?",
+   "answer": "iz Portugala",
+   "wrong": [
+    "iz Španije",
+    "iz Brazila",
+    "iz Italije"
+   ]
+  },
+  {
+   "id": "a1.listening.personal.1.q2",
+   "type": "mc",
+   "q": "Šta je Maria po zanimanju?",
+   "answer": "dizajnerica",
+   "wrong": [
+    "nastavnica",
+    "doktorica",
+    "menadžerica"
+   ]
+  },
+  {
+   "id": "a1.listening.personal.1.q3",
+   "type": "mc",
+   "q": "Koji joj je ovo dan na poslu?",
+   "answer": "prvi",
+   "wrong": [
+    "drugi",
+    "posljednji",
+    "peti"
+   ]
+  },
+  {
+   "id": "a1.listening.personal.1.q4",
+   "type": "mc",
+   "q": "Ko je u Lisabonu?",
+   "answer": "njeni roditelji",
+   "wrong": [
+    "njen muž",
+    "njena sestra",
+    "Ben"
+   ]
+  }
+ ]
+}

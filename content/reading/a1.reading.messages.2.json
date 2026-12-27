@@ -1,0 +1,52 @@
+{
+ "id": "a1.reading.messages.2",
+ "comp": "a1.reading.messages",
+ "title": "Ključevi",
+ "text": "Hello Sara, I am not at home today. The keys are with our neighbour, Mrs Hill, at number 12. There is some soup in the fridge. Please don't open the kitchen window, because it is broken. See you on Sunday! Dad",
+ "questions": [
+  {
+   "id": "a1.reading.messages.2.q1",
+   "type": "mc",
+   "q": "Kod koga su ključevi?",
+   "answer": "kod komšinice",
+   "wrong": [
+    "kod tate",
+    "u frižideru",
+    "kod Sare"
+   ]
+  },
+  {
+   "id": "a1.reading.messages.2.q2",
+   "type": "mc",
+   "q": "Šta je u frižideru?",
+   "answer": "supa",
+   "wrong": [
+    "ključ",
+    "sok",
+    "torta"
+   ]
+  },
+  {
+   "id": "a1.reading.messages.2.q3",
+   "type": "mc",
+   "q": "Šta nije ispravno?",
+   "answer": "kuhinjski prozor",
+   "wrong": [
+    "frižider",
+    "vrata",
+    "ključ"
+   ]
+  },
+  {
+   "id": "a1.reading.messages.2.q4",
+   "type": "mc",
+   "q": "Kada se tata vraća?",
+   "answer": "u nedjelju",
+   "wrong": [
+    "danas",
+    "sutra",
+    "u ponedjeljak"
+   ]
+  }
+ ]
+}

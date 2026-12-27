@@ -1,0 +1,88 @@
+{
+ "id": "b2.listening.debates.1",
+ "comp": "b2.listening.debates",
+ "title": "Ocjene u školi",
+ "script": [
+  {
+   "who": "A",
+   "say": "If we abolish grades, students will simply stop trying. Like it or not, grades are feedback."
+  },
+  {
+   "who": "B",
+   "say": "They're feedback of the poorest kind. A number tells you where you stand, not what to do next. Written comments do."
+  },
+  {
+   "who": "A",
+   "say": "In an ideal world, perhaps. But a teacher with a hundred and fifty students can't write an essay about each of them."
+  },
+  {
+   "who": "B",
+   "say": "I'll grant you that, and I'm not suggesting it for every piece of homework. But for major projects it's perfectly realistic, and studies show students ignore the comment the moment there's a number next to it."
+  },
+  {
+   "who": "A",
+   "say": "Then we may be closer than I thought. I'd accept comments only for projects, provided that final exams keep their grades."
+  },
+  {
+   "who": "B",
+   "say": "I could support that as a first step."
+  }
+ ],
+ "questions": [
+  {
+   "id": "b2.listening.debates.1.q1",
+   "type": "mc",
+   "q": "Why does A defend grades?",
+   "answer": "They motivate students and give information.",
+   "wrong": [
+    "They are cheap to print.",
+    "Parents insist on them.",
+    "They prevent cheating."
+   ]
+  },
+  {
+   "id": "b2.listening.debates.1.q2",
+   "type": "mc",
+   "q": "What is B's criticism of grades?",
+   "answer": "They don't show how to improve.",
+   "wrong": [
+    "They are unfair to teachers.",
+    "They are too low.",
+    "They take too long to give."
+   ]
+  },
+  {
+   "id": "b2.listening.debates.1.q3",
+   "type": "mc",
+   "q": "Which practical problem does A raise?",
+   "answer": "Teachers have too many students.",
+   "wrong": [
+    "Students can't read comments.",
+    "Projects are too expensive.",
+    "Exams are too short."
+   ]
+  },
+  {
+   "id": "b2.listening.debates.1.q4",
+   "type": "mc",
+   "q": "What does B admit?",
+   "answer": "Comments aren't possible for everything.",
+   "wrong": [
+    "Grades work better.",
+    "Studies are unreliable.",
+    "Homework is useless."
+   ]
+  },
+  {
+   "id": "b2.listening.debates.1.q5",
+   "type": "mc",
+   "q": "How does the discussion end?",
+   "answer": "with a partial compromise",
+   "wrong": [
+    "with no agreement at all",
+    "with A giving up completely",
+    "with B walking away"
+   ]
+  }
+ ]
+}

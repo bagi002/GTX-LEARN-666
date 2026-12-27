@@ -1,0 +1,74 @@
+{
+ "id": "a1.listening.numbers.2",
+ "comp": "a1.listening.numbers",
+ "title": "Broj telefona",
+ "script": [
+  {
+   "who": "A",
+   "say": "Can I have your phone number, please?"
+  },
+  {
+   "who": "B",
+   "say": "Yes, it's oh seven seven, three one nine, eight five two."
+  },
+  {
+   "who": "A",
+   "say": "And your address?"
+  },
+  {
+   "who": "B",
+   "say": "Seventeen Park Street."
+  },
+  {
+   "who": "A",
+   "say": "And how old are you?"
+  },
+  {
+   "who": "B",
+   "say": "I'm thirty."
+  }
+ ],
+ "questions": [
+  {
+   "id": "a1.listening.numbers.2.q1",
+   "type": "type",
+   "q": "Koje su posljednje tri cifre telefona?",
+   "accept": [
+    "852"
+   ]
+  },
+  {
+   "id": "a1.listening.numbers.2.q2",
+   "type": "mc",
+   "q": "Koji je kućni broj?",
+   "answer": "17",
+   "wrong": [
+    "70",
+    "7",
+    "16"
+   ]
+  },
+  {
+   "id": "a1.listening.numbers.2.q3",
+   "type": "mc",
+   "q": "Koliko osoba ima godina?",
+   "answer": "30",
+   "wrong": [
+    "13",
+    "33",
+    "20"
+   ]
+  },
+  {
+   "id": "a1.listening.numbers.2.q4",
+   "type": "mc",
+   "q": "Kako se zove ulica?",
+   "answer": "Park Street",
+   "wrong": [
+    "Bark Street",
+    "Dark Street",
+    "Bank Street"
+   ]
+  }
+ ]
+}

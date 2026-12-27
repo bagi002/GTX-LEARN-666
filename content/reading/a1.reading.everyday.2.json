@@ -1,0 +1,52 @@
+{
+ "id": "a1.reading.everyday.2",
+ "comp": "a1.reading.everyday",
+ "title": "Naš stan",
+ "text": "We live in a flat near the river. There are three rooms, a kitchen and a small bathroom. The living room is big and has two windows. There isn't a garden, but there is a park in front of the building. The flat is not expensive, but it is on the fifth floor and there is no lift.",
+ "questions": [
+  {
+   "id": "a1.reading.everyday.2.q1",
+   "type": "mc",
+   "q": "Koliko soba ima stan?",
+   "answer": "tri",
+   "wrong": [
+    "dvije",
+    "četiri",
+    "pet"
+   ]
+  },
+  {
+   "id": "a1.reading.everyday.2.q2",
+   "type": "mc",
+   "q": "Šta stan nema?",
+   "answer": "baštu",
+   "wrong": [
+    "kuhinju",
+    "kupatilo",
+    "prozore"
+   ]
+  },
+  {
+   "id": "a1.reading.everyday.2.q3",
+   "type": "mc",
+   "q": "Šta je ispred zgrade?",
+   "answer": "park",
+   "wrong": [
+    "rijeka",
+    "prodavnica",
+    "parking"
+   ]
+  },
+  {
+   "id": "a1.reading.everyday.2.q4",
+   "type": "mc",
+   "q": "Koji je problem sa stanom?",
+   "answer": "peti sprat bez lifta",
+   "wrong": [
+    "veoma je skup",
+    "daleko je od rijeke",
+    "nema prozora"
+   ]
+  }
+ ]
+}

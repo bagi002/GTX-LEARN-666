@@ -1,0 +1,76 @@
+{
+ "id": "b1.listening.talks.1",
+ "comp": "b1.listening.talks",
+ "title": "Kako učimo riječi",
+ "script": [
+  {
+   "who": "A",
+   "say": "Many people think that the best way to learn vocabulary is to read a list again and again. In fact, that's one of the least effective methods. What works much better is trying to remember the word before you look at the answer. Even if you make a mistake, your brain pays more attention."
+  },
+  {
+   "who": "A",
+   "say": "The second point is timing. If you review a word just before you forget it, you'll remember it for longer. So ten minutes every day is better than two hours on Sunday."
+  },
+  {
+   "who": "A",
+   "say": "And finally, use the word. Say it in a sentence about your own life. A word that means something to you is very hard to forget."
+  }
+ ],
+ "questions": [
+  {
+   "id": "b1.listening.talks.1.q1",
+   "type": "mc",
+   "q": "What does the speaker say about reading lists?",
+   "answer": "It's not very effective.",
+   "wrong": [
+    "It's the best method.",
+    "It's good for beginners.",
+    "It takes too little time."
+   ]
+  },
+  {
+   "id": "b1.listening.talks.1.q2",
+   "type": "mc",
+   "q": "What is better than reading the answer?",
+   "answer": "trying to recall it first",
+   "wrong": [
+    "writing it ten times",
+    "listening to it",
+    "translating it"
+   ]
+  },
+  {
+   "id": "b1.listening.talks.1.q3",
+   "type": "mc",
+   "q": "When is the best time to review a word?",
+   "answer": "shortly before you would forget it",
+   "wrong": [
+    "immediately after learning it",
+    "once a month",
+    "only on Sundays"
+   ]
+  },
+  {
+   "id": "b1.listening.talks.1.q4",
+   "type": "mc",
+   "q": "What does the speaker recommend?",
+   "answer": "short daily practice",
+   "wrong": [
+    "long weekend sessions",
+    "learning without mistakes",
+    "studying with a friend"
+   ]
+  },
+  {
+   "id": "b1.listening.talks.1.q5",
+   "type": "mc",
+   "q": "Why use a word about your own life?",
+   "answer": "Personal meaning helps memory.",
+   "wrong": [
+    "It improves pronunciation.",
+    "It's easier to spell.",
+    "It impresses other people."
+   ]
+  }
+ ]
+}

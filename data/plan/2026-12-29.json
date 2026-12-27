@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-29",
+  "by": "auto",
+  "focus": "Lekcija: Glagol TO BE",
+  "tasks": [
+    {
+      "id": "2026-12-29-1",
+      "ref": "words",
+      "title": "Riječi",
+      "minutes": 8,
+      "where": "site",
+      "why": "Ponavljanje kojem je došao rok i nekoliko novih."
+    },
+    {
+      "id": "2026-12-29-2",
+      "ref": "lesson:a1.grammar.be",
+      "title": "Lekcija: Glagol TO BE",
+      "minutes": 12,
+      "where": "site",
+      "why": "Sljedeća nedokazana stavka."
+    },
+    {
+      "id": "2026-12-29-3",
+      "ref": "agent:a1.speaking.daily",
+      "title": "Govor sa agentom: Moj dan",
+      "minutes": 12,
+      "where": "agent",
+      "why": "Cilj: opišem običan dan jednostavnim rečenicama."
+    }
+  ]
+}

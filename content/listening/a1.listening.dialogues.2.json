@@ -1,0 +1,85 @@
+{
+ "id": "a1.listening.dialogues.2",
+ "comp": "a1.listening.dialogues",
+ "title": "U prodavnici",
+ "script": [
+  {
+   "who": "A",
+   "say": "Can I help you?"
+  },
+  {
+   "who": "B",
+   "say": "Yes, I'm looking for a jacket."
+  },
+  {
+   "who": "A",
+   "say": "What colour?"
+  },
+  {
+   "who": "B",
+   "say": "Black or blue."
+  },
+  {
+   "who": "A",
+   "say": "We have this blue one. What size are you?"
+  },
+  {
+   "who": "B",
+   "say": "Medium. Can I try it on?"
+  },
+  {
+   "who": "A",
+   "say": "Sure. The room is behind you."
+  },
+  {
+   "who": "B",
+   "say": "It's nice, but it's too expensive for me. Thank you."
+  }
+ ],
+ "questions": [
+  {
+   "id": "a1.listening.dialogues.2.q1",
+   "type": "mc",
+   "q": "Šta osoba traži?",
+   "answer": "jaknu",
+   "wrong": [
+    "cipele",
+    "torbu",
+    "košulju"
+   ]
+  },
+  {
+   "id": "a1.listening.dialogues.2.q2",
+   "type": "mc",
+   "q": "Koje boje je jakna koju probaju?",
+   "answer": "plave",
+   "wrong": [
+    "crne",
+    "bijele",
+    "zelene"
+   ]
+  },
+  {
+   "id": "a1.listening.dialogues.2.q3",
+   "type": "mc",
+   "q": "Koju veličinu nosi?",
+   "answer": "srednju",
+   "wrong": [
+    "malu",
+    "veliku",
+    "ne zna"
+   ]
+  },
+  {
+   "id": "a1.listening.dialogues.2.q4",
+   "type": "mc",
+   "q": "Zašto je ne kupuje?",
+   "answer": "preskupa je",
+   "wrong": [
+    "premala je",
+    "ne sviđa mu se",
+    "nema boje"
+   ]
+  }
+ ]
+}

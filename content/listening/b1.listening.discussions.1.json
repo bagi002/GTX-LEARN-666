@@ -1,0 +1,88 @@
+{
+ "id": "b1.listening.discussions.1",
+ "comp": "b1.listening.discussions",
+ "title": "Rad od kuće",
+ "script": [
+  {
+   "who": "A",
+   "say": "I think we should all come back to the office. We've lost that feeling of being a team."
+  },
+  {
+   "who": "B",
+   "say": "I see your point, but I get twice as much done at home. Nobody interrupts me."
+  },
+  {
+   "who": "A",
+   "say": "Maybe you do, but what about new people? They can't learn anything from an empty office."
+  },
+  {
+   "who": "B",
+   "say": "That's true. I hadn't thought about that. How about two fixed days a week, when everybody comes?"
+  },
+  {
+   "who": "A",
+   "say": "I could live with that, as long as those days aren't Monday and Friday."
+  },
+  {
+   "who": "B",
+   "say": "Agreed. Nobody would come anyway."
+  }
+ ],
+ "questions": [
+  {
+   "id": "b1.listening.discussions.1.q1",
+   "type": "mc",
+   "q": "What is A's main concern?",
+   "answer": "Team spirit has suffered.",
+   "wrong": [
+    "People are lazy.",
+    "The office is expensive.",
+    "Clients complain."
+   ]
+  },
+  {
+   "id": "b1.listening.discussions.1.q2",
+   "type": "mc",
+   "q": "Why does B prefer working at home?",
+   "answer": "fewer interruptions",
+   "wrong": [
+    "shorter meetings",
+    "a better computer",
+    "lower costs"
+   ]
+  },
+  {
+   "id": "b1.listening.discussions.1.q3",
+   "type": "mc",
+   "q": "Which argument changes B's mind a little?",
+   "answer": "New employees need others around.",
+   "wrong": [
+    "Managers want control.",
+    "The office is empty.",
+    "Home is noisy."
+   ]
+  },
+  {
+   "id": "b1.listening.discussions.1.q4",
+   "type": "mc",
+   "q": "What do they agree on?",
+   "answer": "two common office days",
+   "wrong": [
+    "a full return to the office",
+    "working only at home",
+    "a new office"
+   ]
+  },
+  {
+   "id": "b1.listening.discussions.1.q5",
+   "type": "mc",
+   "q": "Which days do they want to avoid?",
+   "answer": "Monday and Friday",
+   "wrong": [
+    "Tuesday and Thursday",
+    "Wednesday and Friday",
+    "the weekend"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "id": "a2.listening.stories.1",
+ "comp": "a2.listening.stories",
+ "title": "Izgubljeni pas",
+ "script": [
+  {
+   "who": "A",
+   "say": "Last winter our dog, Max, ran away. First we looked for him in the park, but he wasn't there. Then we put his photo in the shops. After three days, a woman from the next village called us. She said, there is a brown dog in my kitchen and he is eating my dinner. We drove there at once. Max was fat and happy, and he didn't want to come home."
+  }
+ ],
+ "questions": [
+  {
+   "id": "a2.listening.stories.1.q1",
+   "type": "mc",
+   "q": "What did they do first?",
+   "answer": "looked in the park",
+   "wrong": [
+    "called the police",
+    "put up photos",
+    "drove to the village"
+   ]
+  },
+  {
+   "id": "a2.listening.stories.1.q2",
+   "type": "mc",
+   "q": "Who found the dog?",
+   "answer": "a woman from another village",
+   "wrong": [
+    "a shop worker",
+    "a neighbour",
+    "a policeman"
+   ]
+  },
+  {
+   "id": "a2.listening.stories.1.q3",
+   "type": "mc",
+   "q": "How long was the dog missing?",
+   "answer": "three days",
+   "wrong": [
+    "one day",
+    "a week",
+    "the whole winter"
+   ]
+  },
+  {
+   "id": "a2.listening.stories.1.q4",
+   "type": "mc",
+   "q": "Where was the dog?",
+   "answer": "in a kitchen",
+   "wrong": [
+    "in a shop",
+    "in a park",
+    "in a car"
+   ]
+  },
+  {
+   "id": "a2.listening.stories.1.q5",
+   "type": "mc",
+   "q": "How was Max when they found him?",
+   "answer": "in good condition",
+   "wrong": [
+    "hungry and cold",
+    "ill",
+    "afraid"
+   ]
+  }
+ ]
+}

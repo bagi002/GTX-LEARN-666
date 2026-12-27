@@ -1,0 +1,63 @@
+{
+ "id": "a2.reading.instructions.1",
+ "comp": "a2.reading.instructions",
+ "title": "Aparat za kafu",
+ "text": "HOW TO USE THE COFFEE MACHINE\n1. Fill the tank with cold water. Never use hot water.\n2. Put your cup under the machine before you press the button.\n3. Press once for a small coffee and twice for a large one.\n4. If the red light is on, the machine needs cleaning. Don't use it. Call Peter (ext. 24).\n5. After use, throw the old coffee in the brown bin, not in the sink.",
+ "questions": [
+  {
+   "id": "a2.reading.instructions.1.q1",
+   "type": "mc",
+   "q": "What kind of water must you use?",
+   "answer": "cold",
+   "wrong": [
+    "hot",
+    "warm",
+    "any"
+   ]
+  },
+  {
+   "id": "a2.reading.instructions.1.q2",
+   "type": "mc",
+   "q": "How do you get a large coffee?",
+   "answer": "press the button twice",
+   "wrong": [
+    "press the button once",
+    "use a large cup",
+    "hold the button"
+   ]
+  },
+  {
+   "id": "a2.reading.instructions.1.q3",
+   "type": "mc",
+   "q": "What does the red light mean?",
+   "answer": "The machine must be cleaned.",
+   "wrong": [
+    "The coffee is ready.",
+    "There is no water.",
+    "The coffee is hot."
+   ]
+  },
+  {
+   "id": "a2.reading.instructions.1.q4",
+   "type": "mc",
+   "q": "Where does the old coffee go?",
+   "answer": "in the brown bin",
+   "wrong": [
+    "in the sink",
+    "in the tank",
+    "in the cup"
+   ]
+  },
+  {
+   "id": "a2.reading.instructions.1.q5",
+   "type": "mc",
+   "q": "What should you do first?",
+   "answer": "fill the tank",
+   "wrong": [
+    "press the button",
+    "call Peter",
+    "clean the machine"
+   ]
+  }
+ ]
+}

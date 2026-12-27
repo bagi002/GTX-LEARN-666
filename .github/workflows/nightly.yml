@@ -1,0 +1,23 @@
+name: Noćno osvježavanje
+
+on:
+  schedule:
+    - cron: "17 1 * * *" # poslije ponoći po lokalnom vremenu
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+          fetch-depth: 0
+      - run: python3 tools/gtx.py plan
+      - run: bash .github/scripts/save.sh "Novi dan" --always

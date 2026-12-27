@@ -1,0 +1,57 @@
+{
+ "id": "a1.listening.directions.2",
+ "comp": "a1.listening.directions",
+ "title": "Najava u vozu",
+ "script": [
+  {
+   "who": "A",
+   "say": "Good afternoon. This is the train to Bristol. The next stop is Reading. The café is in coach four. Please don't smoke on the train. Thank you."
+  }
+ ],
+ "questions": [
+  {
+   "id": "a1.listening.directions.2.q1",
+   "type": "mc",
+   "q": "Kuda ide voz?",
+   "answer": "u Bristol",
+   "wrong": [
+    "u Reading",
+    "u London",
+    "u Brighton"
+   ]
+  },
+  {
+   "id": "a1.listening.directions.2.q2",
+   "type": "mc",
+   "q": "U kojem vagonu je kafić?",
+   "answer": "u četvrtom",
+   "wrong": [
+    "u prvom",
+    "u petom",
+    "u četrnaestom"
+   ]
+  },
+  {
+   "id": "a1.listening.directions.2.q3",
+   "type": "mc",
+   "q": "Šta je zabranjeno?",
+   "answer": "pušenje",
+   "wrong": [
+    "telefoniranje",
+    "jelo",
+    "spavanje"
+   ]
+  },
+  {
+   "id": "a1.listening.directions.2.q4",
+   "type": "mc",
+   "q": "U koje doba dana je najava?",
+   "answer": "poslije podne",
+   "wrong": [
+    "ujutro",
+    "uvečer",
+    "noću"
+   ]
+  }
+ ]
+}

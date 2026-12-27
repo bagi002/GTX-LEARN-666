@@ -1,0 +1,21 @@
+{
+  "repo": "bagi002/GTX-LEARN-666",
+  "timezone": "Europe/Sarajevo",
+  "start_date": "2026-12-28",
+  "goal": {
+    "level": "B1",
+    "target_date": null
+  },
+  "pace": {
+    "minutes_per_day": 30,
+    "rest_days": [6]
+  },
+  "telegram": {
+    "morning": "08:00",
+    "quiz": "13:00",
+    "reminder": "18:30",
+    "evening": "20:30",
+    "checkin_weekdays": [1, 3, 5]
+  },
+  "site": "https://bagi002.github.io/GTX-LEARN-666/"
+}

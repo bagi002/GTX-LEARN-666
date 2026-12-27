@@ -1,0 +1,52 @@
+{
+ "id": "a1.reading.everyday.1",
+ "comp": "a1.reading.everyday",
+ "title": "Moj dan",
+ "text": "I get up at six o'clock. I don't eat breakfast at home. I buy a sandwich at the station and I eat it on the train. I start work at eight and finish at four. After work I go to the gym or meet my friends. I usually go to bed at eleven, but on Fridays I go to bed late.",
+ "questions": [
+  {
+   "id": "a1.reading.everyday.1.q1",
+   "type": "mc",
+   "q": "Gdje osoba jede doručak?",
+   "answer": "u vozu",
+   "wrong": [
+    "kod kuće",
+    "na poslu",
+    "u teretani"
+   ]
+  },
+  {
+   "id": "a1.reading.everyday.1.q2",
+   "type": "mc",
+   "q": "Koliko sati dnevno radi?",
+   "answer": "osam",
+   "wrong": [
+    "četiri",
+    "šest",
+    "jedanaest"
+   ]
+  },
+  {
+   "id": "a1.reading.everyday.1.q3",
+   "type": "mc",
+   "q": "Šta radi poslije posla?",
+   "answer": "ide u teretanu ili kod prijatelja",
+   "wrong": [
+    "odmah ide spavati",
+    "kupuje sendvič",
+    "uči"
+   ]
+  },
+  {
+   "id": "a1.reading.everyday.1.q4",
+   "type": "mc",
+   "q": "Kojim danom ide kasno spavati?",
+   "answer": "petkom",
+   "wrong": [
+    "subotom",
+    "nedjeljom",
+    "svaki dan"
+   ]
+  }
+ ]
+}

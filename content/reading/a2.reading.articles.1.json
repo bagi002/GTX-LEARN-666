@@ -1,0 +1,63 @@
+{
+ "id": "a2.reading.articles.1",
+ "comp": "a2.reading.articles",
+ "title": "Bez telefona",
+ "text": "Last month, twenty students in Oslo tried to live without their phones for one week. The first two days were the worst. 'I looked for my phone every five minutes,' says Erik, 17. 'I didn't know what to do on the bus.'\n\nBut after four days something changed. The students started to talk more at lunch, and most of them slept better. Three students stopped the experiment early because their parents were worried.\n\nAt the end, everyone was happy to have their phones back. However, half of the group decided to switch them off after 9 p.m.",
+ "questions": [
+  {
+   "id": "a2.reading.articles.1.q1",
+   "type": "mc",
+   "q": "How long was the experiment?",
+   "answer": "one week",
+   "wrong": [
+    "two days",
+    "four days",
+    "one month"
+   ]
+  },
+  {
+   "id": "a2.reading.articles.1.q2",
+   "type": "mc",
+   "q": "How did the students feel at the beginning?",
+   "answer": "It was difficult for them.",
+   "wrong": [
+    "They were relaxed.",
+    "They slept very well.",
+    "They were happy."
+   ]
+  },
+  {
+   "id": "a2.reading.articles.1.q3",
+   "type": "mc",
+   "q": "What improved after a few days?",
+   "answer": "sleep and conversation",
+   "wrong": [
+    "their marks",
+    "their health and sport",
+    "their English"
+   ]
+  },
+  {
+   "id": "a2.reading.articles.1.q4",
+   "type": "mc",
+   "q": "Why did three students stop?",
+   "answer": "Their parents were worried.",
+   "wrong": [
+    "They were ill.",
+    "They lost their phones.",
+    "They were bored."
+   ]
+  },
+  {
+   "id": "a2.reading.articles.1.q5",
+   "type": "mc",
+   "q": "What did half of the group decide to do?",
+   "answer": "turn off their phones at night",
+   "wrong": [
+    "sell their phones",
+    "repeat the experiment",
+    "never use phones again"
+   ]
+  }
+ ]
+}

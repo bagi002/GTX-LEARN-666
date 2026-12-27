@@ -1,0 +1,63 @@
+{
+ "id": "b1.reading.workplace.1",
+ "comp": "b1.reading.workplace",
+ "title": "Promjena sistema",
+ "text": "To: All staff\nSubject: Expense claims\n\nFrom 1 March, all expense claims must be submitted through the new online system. Paper forms will no longer be accepted, even if they are signed by a manager.\n\nThe new system has been introduced because, on average, claims were taking six weeks to be paid. We expect this to fall to ten days. However, this will only be possible if receipts are uploaded within two weeks of the purchase. Claims submitted later will be considered only in exceptional cases.\n\nIf you are travelling before 1 March but returning after that date, please use the new system for the whole trip.\n\nShort training sessions will be held next week. They are optional, but strongly recommended for anyone who travels regularly.",
+ "questions": [
+  {
+   "id": "b1.reading.workplace.1.q1",
+   "type": "mc",
+   "q": "What happens to paper forms after 1 March?",
+   "answer": "They won't be accepted.",
+   "wrong": [
+    "They need a manager's signature.",
+    "They will be paid in ten days.",
+    "They are only for short trips."
+   ]
+  },
+  {
+   "id": "b1.reading.workplace.1.q2",
+   "type": "mc",
+   "q": "Why was the new system introduced?",
+   "answer": "Payments were too slow.",
+   "wrong": [
+    "Too many people travelled.",
+    "Paper was too expensive.",
+    "Managers lost the forms."
+   ]
+  },
+  {
+   "id": "b1.reading.workplace.1.q3",
+   "type": "mc",
+   "q": "What is the normal limit for uploading receipts?",
+   "answer": "two weeks after buying",
+   "wrong": [
+    "ten days after the trip",
+    "six weeks after buying",
+    "before 1 March"
+   ]
+  },
+  {
+   "id": "b1.reading.workplace.1.q4",
+   "type": "mc",
+   "q": "Someone travels from 27 February to 4 March. What should they use?",
+   "answer": "the new system for everything",
+   "wrong": [
+    "paper for February, online for March",
+    "only paper forms",
+    "no form at all"
+   ]
+  },
+  {
+   "id": "b1.reading.workplace.1.q5",
+   "type": "mc",
+   "q": "What do we learn about the training?",
+   "answer": "Nobody is forced to attend.",
+   "wrong": [
+    "It is only for managers.",
+    "It is required for travellers.",
+    "It takes two weeks."
+   ]
+  }
+ ]
+}

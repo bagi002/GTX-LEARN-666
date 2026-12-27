@@ -1,0 +1,73 @@
+{
+ "id": "a1.listening.directions.1",
+ "comp": "a1.listening.directions",
+ "title": "Do banke",
+ "script": [
+  {
+   "who": "A",
+   "say": "Excuse me, where is the bank?"
+  },
+  {
+   "who": "B",
+   "say": "Go straight and turn left at the church. The bank is next to the supermarket."
+  },
+  {
+   "who": "A",
+   "say": "Is it far?"
+  },
+  {
+   "who": "B",
+   "say": "No, it's five minutes on foot."
+  },
+  {
+   "who": "A",
+   "say": "Thank you!"
+  }
+ ],
+ "questions": [
+  {
+   "id": "a1.listening.directions.1.q1",
+   "type": "mc",
+   "q": "Gdje treba skrenuti?",
+   "answer": "lijevo kod crkve",
+   "wrong": [
+    "desno kod crkve",
+    "lijevo kod banke",
+    "desno kod supermarketa"
+   ]
+  },
+  {
+   "id": "a1.listening.directions.1.q2",
+   "type": "mc",
+   "q": "Pored čega je banka?",
+   "answer": "pored supermarketa",
+   "wrong": [
+    "pored crkve",
+    "pored stanice",
+    "pored škole"
+   ]
+  },
+  {
+   "id": "a1.listening.directions.1.q3",
+   "type": "mc",
+   "q": "Koliko treba pješke?",
+   "answer": "5 minuta",
+   "wrong": [
+    "15 minuta",
+    "50 minuta",
+    "2 minute"
+   ]
+  },
+  {
+   "id": "a1.listening.directions.1.q4",
+   "type": "mc",
+   "q": "Šta osoba traži?",
+   "answer": "banku",
+   "wrong": [
+    "crkvu",
+    "supermarket",
+    "autobus"
+   ]
+  }
+ ]
+}

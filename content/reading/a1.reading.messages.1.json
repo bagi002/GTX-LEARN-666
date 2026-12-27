@@ -1,0 +1,52 @@
+{
+ "id": "a1.reading.messages.1",
+ "comp": "a1.reading.messages",
+ "title": "Poruka od Emme",
+ "text": "Hi Adi! I'm at the station, but my train is late. I will be there at 6.30, not at 6.00. Can you buy the cinema tickets? The film starts at 7.00. I have the money. Thanks! Emma",
+ "questions": [
+  {
+   "id": "a1.reading.messages.1.q1",
+   "type": "mc",
+   "q": "Zašto Emma kasni?",
+   "answer": "voz kasni",
+   "wrong": [
+    "nema novca",
+    "radi do kasno",
+    "izgubila je karte"
+   ]
+  },
+  {
+   "id": "a1.reading.messages.1.q2",
+   "type": "mc",
+   "q": "U koliko sati stiže?",
+   "answer": "u 6.30",
+   "wrong": [
+    "u 6.00",
+    "u 7.00",
+    "u 7.30"
+   ]
+  },
+  {
+   "id": "a1.reading.messages.1.q3",
+   "type": "mc",
+   "q": "Šta Adi treba uraditi?",
+   "answer": "kupiti karte",
+   "wrong": [
+    "doći na stanicu",
+    "donijeti novac",
+    "pozvati taksi"
+   ]
+  },
+  {
+   "id": "a1.reading.messages.1.q4",
+   "type": "mc",
+   "q": "Šta počinje u 7.00?",
+   "answer": "film",
+   "wrong": [
+    "voz",
+    "posao",
+    "večera"
+   ]
+  }
+ ]
+}
