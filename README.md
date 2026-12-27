@@ -20,7 +20,8 @@ sajt, Telegram bot i svaki agent s kojim vježbam.
    1. U Telegramu piši `@BotFather`, pošalji `/newbot` i sačuvaj token koji dobiješ.
    2. Settings → Secrets and variables → Actions → *New repository secret*, ime `TELEGRAM_BOT_TOKEN`, vrijednost je token. Token nikad ne piši u repo, Issue ni razgovor.
    3. Svom botu pošalji `/start`, pa odmah Actions → *Telegram bot* → *Run workflow*. Bot se veže za prvu osobu koja mu pošalje `/start` i poslije ignoriše sve druge.
-4. **Prilagodi** `data/profile.json`: cilj, minuta dnevno, dan odmora (0 je ponedjeljak, 6 nedjelja), vremena poruka.
+4. **Dnevni planer:** na claude.ai/code otvori zakazani zadatak *Engleski: dnevni planer* i dodaj mu ovaj repo.
+5. **Prilagodi** `data/profile.json`: cilj, minuta dnevno, dan odmora (0 je ponedjeljak, 6 nedjelja), vremena poruka.
 
 ## Svaki dan
 
